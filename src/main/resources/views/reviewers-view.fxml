@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.publishing.controller.ReviewersController"
+            prefWidth="1000" prefHeight="650">
+
+    <top>
+        <VBox spacing="12">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15" />
+            </padding>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Button text="🏠 Главная" onAction="#goBack" styleClass="secondary"/>
+                <Label text="Управление рецензентами" styleClass="title"/>
+            </HBox>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <TextField fx:id="searchField" promptText="Поиск по ФИО или email" prefWidth="320"/>
+                <Button text="Найти" onAction="#handleSearch" styleClass="success"/>
+                <Button text="Сброс" onAction="#handleClearSearch" styleClass="secondary"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="reviewersTable" prefHeight="420">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="fullNameColumn" text="ФИО" prefWidth="190"/>
+                <TableColumn fx:id="emailColumn" text="Email" prefWidth="210"/>
+                <TableColumn fx:id="expertiseColumn" text="Экспертиза" prefWidth="220"/>
+                <TableColumn fx:id="avgScoreColumn" text="Средний балл" prefWidth="120"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="12">
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12" />
+            </padding>
+            <HBox spacing="12">
+                <Button text="Добавить рецензента" onAction="#handleAddReviewer" styleClass="success"/>
+                <Button text="Редактировать" onAction="#handleEditReviewer" styleClass="secondary"/>
+                <Button text="Удалить" onAction="#handleDeleteReviewer" styleClass="danger"/>
+                <Button text="Назначить рецензию" onAction="#handleAssignReview" styleClass="warning"/>
+                <Button text="Написать рецензию" onAction="#handleWriteReview" styleClass="success"/>
+            </HBox>
+
+            <VBox fx:id="detailsPane" spacing="6" style="-fx-border-color: #dee2e6; -fx-border-width: 1;">
+                <padding>
+                    <Insets top="12" right="12" bottom="12" left="12" />
+                </padding>
+                <Label text="Детали рецензента (выберите запись)" style="-fx-font-style: italic; -fx-text-fill: #6c757d;"/>
+            </VBox>
+        </VBox>
+    </bottom>
+
+    <stylesheets>
+        <URL value="@/main-styles.css"/>
+    </stylesheets>
+</BorderPane>

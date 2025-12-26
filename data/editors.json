@@ -1,0 +1,22 @@
+[ {
+  "editorId" : 1,
+  "firstName" : "Елена",
+  "lastName" : "Кузнецова",
+  "email" : "kuznetsova@journal.com",
+  "assignedSubjectAreas" : [ "Искусственный интеллект", "Кибербезопасность" ],
+  "active" : false
+}, {
+  "editorId" : 2,
+  "firstName" : "Андрей",
+  "lastName" : "Смирнов",
+  "email" : "smirnov@journal.com",
+  "assignedSubjectAreas" : [ "Алгоритмы", "Базы данных", "Квантовые вычисления" ],
+  "active" : false
+}, {
+  "editorId" : 3,
+  "firstName" : "Наталья",
+  "lastName" : "Лебедева",
+  "email" : "lebedeva@journal.com",
+  "assignedSubjectAreas" : [ "Алгоритмы", "Оптимизация" ],
+  "active" : false
+} ]

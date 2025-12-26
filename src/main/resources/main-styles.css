@@ -1,0 +1,130 @@
+/* main-styles.css */
+
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+}
+
+/* Общий фон */
+.border-pane {
+    -fx-background-color: #f8f9fa;
+}
+
+/* Заголовки */
+.label {
+    -fx-text-fill: #2c3e50;
+}
+
+.title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Кнопки */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 12;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.button:pressed {
+    -fx-background-color: #1c6ea4;
+}
+
+/* Второстепенные кнопки */
+.button.secondary {
+    -fx-background-color: #e9ecef;
+    -fx-text-fill: #495057;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #dee2e6;
+}
+
+/* Кнопки действий */
+.button.success {
+    -fx-background-color: #27ae60;
+}
+
+.button.success:hover {
+    -fx-background-color: #219653;
+}
+
+.button.warning {
+    -fx-background-color: #f39c12;
+}
+
+.button.warning:hover {
+    -fx-background-color: #d68910;
+}
+
+.button.danger {
+    -fx-background-color: #e74c3c;
+}
+
+.button.danger:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* Таблицы */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 1px;
+    -fx-table-cell-border-color: #e9ecef;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f1f3f5;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 0 0 1 0;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8f9fa;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #e3f2fd;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Поля ввода */
+.text-field, .text-area {
+    -fx-border-color: #ced4da;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-padding: 5px;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+/* Нижняя панель статистики */
+.grid-pane {
+    -fx-background-color: #f1f3f5;
+    -fx-padding: 10px;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.grid-pane .label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #495057;
+}

@@ -1,0 +1,15 @@
+[ {
+  "issueId" : null,
+  "journalId" : 1,
+  "volume" : 3,
+  "number" : 34,
+  "publicationDate" : [ 2025, 12, 26 ],
+  "manuscriptIds" : [ 3 ]
+}, {
+  "issueId" : null,
+  "journalId" : 2,
+  "volume" : 2,
+  "number" : 4,
+  "publicationDate" : [ 2025, 12, 26 ],
+  "manuscriptIds" : [ 1, 3 ]
+} ]

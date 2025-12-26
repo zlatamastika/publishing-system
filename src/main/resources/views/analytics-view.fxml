@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.publishing.controller.AnalyticsController"
+            prefWidth="1000" prefHeight="700">
+
+    <top>
+        <VBox spacing="12">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15" />
+            </padding>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Button text="🏠 Главная" onAction="#goBack" styleClass="secondary"/>
+                <Label text="Аналитика редакционного процесса" styleClass="title"/>
+            </HBox>
+
+            <!-- Прогнозы -->
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Прогнозы:" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                <Button text="Прогноз публикации" onAction="#runPredictionAnalysis" styleClass="secondary"/>
+                <Button text="ЛИНЕЙНАЯ РЕГРЕССИЯ" onAction="#runRegressionAnalysis"
+                        style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </HBox>
+
+            <!-- Запросы -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Запросы:" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+                <Button text="Рукописи по авторам" onAction="#runManuscriptsPerAuthor" styleClass="secondary"/>
+                <Button text="Просроченные" onAction="#runOverdueManuscripts" styleClass="warning"/>
+                <Button text="Принято по темам" onAction="#runAcceptanceBySubject" styleClass="secondary"/>
+                <Button text="Средний балл" onAction="#runAverageReviewScore" styleClass="secondary"/>
+                <Button text="Топ рецензентов" onAction="#runTopReviewers" styleClass="success"/>
+                <Button text="Рецензии по реком." onAction="#runReviewsByRecommendation" styleClass="secondary"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TextArea fx:id="resultsArea" wrapText="true" editable="false"/>
+    </center>
+
+    <bottom>
+        <GridPane hgap="20" vgap="6">
+            <padding>
+                <Insets top="12" right="20" bottom="12" left="20" />
+            </padding>
+            <style>-fx-border-color: #dee2e6; -fx-border-width: 1 0 0 0;</style>
+            <Label fx:id="totalAuthorsLabel" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label fx:id="totalManuscriptsLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label fx:id="acceptedLabel" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+            <Label fx:id="acceptanceRateLabel" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="avgProcessingLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </GridPane>
+    </bottom>
+
+    <stylesheets>
+        <URL value="@/main-styles.css"/>
+    </stylesheets>
+</BorderPane>

@@ -1,0 +1,29 @@
+[ {
+  "reviewerId" : 1,
+  "firstName" : "Ольга",
+  "lastName" : "Волкова",
+  "email" : "volkova@expert.com",
+  "expertiseAreas" : [ "Искусственный интеллект", "Медицинская диагностика" ],
+  "averageReviewScore" : 4.2
+}, {
+  "reviewerId" : 2,
+  "firstName" : "Игорь",
+  "lastName" : "Попов",
+  "email" : "popov@expert.com",
+  "expertiseAreas" : [ "Криптография", "Квантовые вычисления" ],
+  "averageReviewScore" : 3.8
+}, {
+  "reviewerId" : 3,
+  "firstName" : "Наталья",
+  "lastName" : "Лебедева",
+  "email" : "lebedeva@expert.com",
+  "expertiseAreas" : [ "Алгоритмы", "Оптимизация" ],
+  "averageReviewScore" : 4.5
+}, {
+  "reviewerId" : 4,
+  "firstName" : "Анна",
+  "lastName" : "Сергеева",
+  "email" : "sergeeva@expert.com",
+  "expertiseAreas" : [ "Базы данных", "SQL" ],
+  "averageReviewScore" : 4.0
+} ]

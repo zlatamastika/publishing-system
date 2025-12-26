@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.publishing.controller.MainDashboardController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color: #f5f5f5;">
+
+    <stylesheets>
+        <URL value="@/dashboard-styles.css"/>
+    </stylesheets>
+
+    <center>
+        <VBox alignment="CENTER" spacing="30">
+            <padding>
+                <Insets top="40" right="40" bottom="40" left="40" />
+            </padding>
+            <Label text="Система управления редакционным процессом"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #333;"/>
+
+            <Label text="Выберите раздел для продолжения"
+                   style="-fx-font-size: 16px; -fx-text-fill: #666;"/>
+
+            <HBox spacing="20" alignment="CENTER">
+                <!-- Авторы -->
+                <Button onAction="#goToAuthors" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="👤" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="authorsCountLabel" text="— авторов" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Управление авторами" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <!-- Рукописи -->
+                <Button onAction="#goToManuscripts" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="📄" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="manuscriptsCountLabel" text="— рукописей" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Работа с рукописями" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <!-- Редакторы -->
+                <Button onAction="#goToEditors" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="👨‍💼" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="editorsCountLabel" text="— редакторов" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Управление редакторами" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <!-- Рецензенты -->
+                <Button onAction="#goToReviewers" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="👨‍🔬" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="reviewersCountLabel" text="— рецензентов" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Управление рецензентами" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <!-- Аналитика -->
+                <Button onAction="#goToAnalytics" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="📊" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="publishedCountLabel" text="— опубликовано" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Аналитика и отчёты" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <!-- Журналы -->
+                <Button onAction="#goToJournals" styleClass="dashboard-card" contentDisplay="TOP">
+                    <graphic>
+                        <VBox spacing="8" alignment="CENTER" prefWidth="180" prefHeight="180" style="-fx-padding: 15;">
+                            <Label text="📰" style="-fx-font-size: 40px;"/>
+                            <Label fx:id="journalsCountLabel" text="— журналов" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                            <Label text="Управление журналами" wrapText="true" maxWidth="140" style="-fx-font-size: 11px; -fx-text-fill: #555;"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+            </HBox>
+        </VBox>
+    </center>
+
+    <stylesheets>
+        <URL value="@/dashboard-styles.css"/>
+    </stylesheets>
+</BorderPane>

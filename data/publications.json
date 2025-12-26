@@ -1,0 +1,49 @@
+[ {
+  "publicationId" : null,
+  "manuscriptId" : 1,
+  "issueId" : null,
+  "journalId" : 2,
+  "publicationDate" : [ 2025, 12, 26 ],
+  "pageCount" : 34,
+  "feePaid" : 340.0
+}, {
+  "publicationId" : 2,
+  "manuscriptId" : 2,
+  "issueId" : 1,
+  "journalId" : 1,
+  "publicationDate" : [ 2024, 12, 20 ],
+  "pageCount" : 25,
+  "feePaid" : 250.0
+}, {
+  "publicationId" : null,
+  "manuscriptId" : 3,
+  "issueId" : null,
+  "journalId" : 1,
+  "publicationDate" : [ 2025, 12, 26 ],
+  "pageCount" : 37,
+  "feePaid" : 370.0
+}, {
+  "publicationId" : 4,
+  "manuscriptId" : 6,
+  "issueId" : 2,
+  "journalId" : 2,
+  "publicationDate" : [ 2025, 3, 1 ],
+  "pageCount" : 1,
+  "feePaid" : 10.0
+}, {
+  "publicationId" : 5,
+  "manuscriptId" : 7,
+  "issueId" : 2,
+  "journalId" : 2,
+  "publicationDate" : [ 2025, 3, 1 ],
+  "pageCount" : 29,
+  "feePaid" : 290.0
+}, {
+  "publicationId" : 6,
+  "manuscriptId" : 10,
+  "issueId" : 2,
+  "journalId" : 2,
+  "publicationDate" : [ 2025, 3, 1 ],
+  "pageCount" : 30,
+  "feePaid" : 300.0
+} ]

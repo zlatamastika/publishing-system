@@ -1,0 +1,122 @@
+[ {
+  "manuscriptId" : 1,
+  "title" : "Глубокие нейросети в медицинской диагностике",
+  "authorId" : 1,
+  "submissionDate" : [ 2024, 10, 5 ],
+  "wordCount" : 8500,
+  "status" : "ACCEPTED",
+  "subjectArea" : "Искусственный интеллект",
+  "editorId" : 1,
+  "processingDays" : 448,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 2,
+  "title" : "Эффективные алгоритмы сортировки для больших данных",
+  "authorId" : 2,
+  "submissionDate" : [ 2024, 10, 10 ],
+  "wordCount" : 6200,
+  "status" : "PUBLISHED",
+  "subjectArea" : "Алгоритмы",
+  "editorId" : 2,
+  "processingDays" : 443,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 3,
+  "title" : "Защита от атак на нейросети",
+  "authorId" : 3,
+  "submissionDate" : [ 2024, 11, 1 ],
+  "wordCount" : 9200,
+  "status" : "PUBLISHED",
+  "subjectArea" : "Кибербезопасность",
+  "editorId" : 1,
+  "processingDays" : 421,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 5,
+  "title" : "Оптимизация баз данных в облаке",
+  "authorId" : 2,
+  "submissionDate" : [ 2024, 12, 10 ],
+  "wordCount" : 5500,
+  "status" : "REVISION_REQUESTED",
+  "subjectArea" : "Базы данных",
+  "editorId" : 2,
+  "processingDays" : 382,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 6,
+  "title" : "Использование нейросетей в веб-сервисах",
+  "authorId" : 2,
+  "submissionDate" : [ 2025, 1, 15 ],
+  "wordCount" : 91,
+  "status" : "SUBMITTED",
+  "subjectArea" : "Искусственный интеллект",
+  "editorId" : null,
+  "processingDays" : 346,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 7,
+  "title" : "Новые методы анализа больших данных",
+  "authorId" : 4,
+  "submissionDate" : [ 2025, 2, 1 ],
+  "wordCount" : 7200,
+  "status" : "UNDER_REVIEW",
+  "subjectArea" : "Big Data",
+  "editorId" : 1,
+  "processingDays" : 329,
+  "underReviewOver30Days" : true
+}, {
+  "manuscriptId" : 8,
+  "title" : "Разработка безопасных протоколов",
+  "authorId" : 3,
+  "submissionDate" : [ 2025, 2, 10 ],
+  "wordCount" : 8000,
+  "status" : "REJECTED",
+  "subjectArea" : "Криптография",
+  "editorId" : 1,
+  "processingDays" : 320,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 9,
+  "title" : "Оптимизация SQL-запросов",
+  "authorId" : 5,
+  "submissionDate" : [ 2025, 3, 1 ],
+  "wordCount" : 6000,
+  "status" : "UNDER_REVIEW",
+  "subjectArea" : "Базы данных",
+  "editorId" : 1,
+  "processingDays" : 301,
+  "underReviewOver30Days" : true
+}, {
+  "manuscriptId" : 10,
+  "title" : "Обучение нейросетей на малых выборках",
+  "authorId" : 1,
+  "submissionDate" : [ 2025, 3, 15 ],
+  "wordCount" : 7500,
+  "status" : "UNDER_REVIEW",
+  "subjectArea" : "Искусственный интеллект",
+  "editorId" : 2,
+  "processingDays" : 287,
+  "underReviewOver30Days" : true
+}, {
+  "manuscriptId" : 11,
+  "title" : "Сдача курсовой",
+  "authorId" : 3,
+  "submissionDate" : [ 2025, 12, 27 ],
+  "wordCount" : 2000,
+  "status" : "ACCEPTED",
+  "subjectArea" : "Учеба",
+  "editorId" : 1,
+  "processingDays" : 0,
+  "underReviewOver30Days" : false
+}, {
+  "manuscriptId" : 12,
+  "title" : "Сдача экзамена",
+  "authorId" : 3,
+  "submissionDate" : [ 2025, 12, 27 ],
+  "wordCount" : 3000,
+  "status" : "ACCEPTED",
+  "subjectArea" : "Учеба",
+  "editorId" : 1,
+  "processingDays" : 0,
+  "underReviewOver30Days" : false
+} ]

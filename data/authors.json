@@ -1,0 +1,36 @@
+[ {
+  "authorId" : 1,
+  "firstName" : "Александр",
+  "lastName" : "Иванов",
+  "email" : "ivanov@example.com",
+  "affiliation" : "МГУ",
+  "hindex" : 0
+}, {
+  "authorId" : 2,
+  "firstName" : "Мария",
+  "lastName" : "Петрова",
+  "email" : "petrova@example.com",
+  "affiliation" : "ВШЭ",
+  "hindex" : 0
+}, {
+  "authorId" : 3,
+  "firstName" : "Дмитрий",
+  "lastName" : "Сидоров",
+  "email" : "sidorov@example.com",
+  "affiliation" : "СПбГУ",
+  "hindex" : 0
+}, {
+  "authorId" : 4,
+  "firstName" : "Елена",
+  "lastName" : "Кузнецова",
+  "email" : "kuznetsova@example.com",
+  "affiliation" : "НИУ ВШЭ",
+  "hindex" : 0
+}, {
+  "authorId" : 5,
+  "firstName" : "Игорь",
+  "lastName" : "Попов",
+  "email" : "popov@example.com",
+  "affiliation" : "МИФИ",
+  "hindex" : 0
+} ]

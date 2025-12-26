@@ -1,0 +1,82 @@
+[ {
+  "reviewId" : 1,
+  "manuscriptId" : 1,
+  "reviewerId" : 1,
+  "editorId" : 1,
+  "score" : 5,
+  "comments" : "Отличная работа, рекомендую к публикации.",
+  "recommendation" : "ACCEPT",
+  "reviewDate" : [ 2024, 11, 10 ]
+}, {
+  "reviewId" : 2,
+  "manuscriptId" : 2,
+  "reviewerId" : 3,
+  "editorId" : 2,
+  "score" : 4,
+  "comments" : "Хорошая работа, нужны небольшие правки.",
+  "recommendation" : "MINOR_REVISION",
+  "reviewDate" : [ 2024, 11, 15 ]
+}, {
+  "reviewId" : 3,
+  "manuscriptId" : 3,
+  "reviewerId" : 1,
+  "editorId" : 1,
+  "score" : 5,
+  "comments" : "Высококачественное исследование.",
+  "recommendation" : "ACCEPT",
+  "reviewDate" : [ 2024, 11, 20 ]
+}, {
+  "reviewId" : null,
+  "manuscriptId" : 4,
+  "reviewerId" : 1,
+  "editorId" : null,
+  "score" : 0,
+  "comments" : "",
+  "recommendation" : "ASSIGNED",
+  "reviewDate" : [ 2025, 12, 26 ]
+}, {
+  "reviewId" : 5,
+  "manuscriptId" : 5,
+  "reviewerId" : 3,
+  "editorId" : 2,
+  "score" : 4,
+  "comments" : "Хорошо написано, но нужно улучшить экспериментальную часть.",
+  "recommendation" : "MINOR_REVISION",
+  "reviewDate" : [ 2025, 1, 20 ]
+}, {
+  "reviewId" : 6,
+  "manuscriptId" : 7,
+  "reviewerId" : 1,
+  "editorId" : 1,
+  "score" : 4,
+  "comments" : "Перспективная тема, но требуется больше данных.",
+  "recommendation" : "MINOR_REVISION",
+  "reviewDate" : [ 2025, 3, 1 ]
+}, {
+  "reviewId" : null,
+  "manuscriptId" : 7,
+  "reviewerId" : 1,
+  "editorId" : null,
+  "score" : 0,
+  "comments" : "",
+  "recommendation" : "ASSIGNED",
+  "reviewDate" : [ 2025, 12, 26 ]
+}, {
+  "reviewId" : null,
+  "manuscriptId" : 11,
+  "reviewerId" : 1,
+  "editorId" : null,
+  "score" : 5,
+  "comments" : "",
+  "recommendation" : "ACCEPT",
+  "reviewDate" : [ 2025, 12, 27 ]
+}, {
+  "reviewId" : null,
+  "manuscriptId" : 12,
+  "reviewerId" : 1,
+  "editorId" : null,
+  "score" : 4,
+  "comments" : "",
+  "recommendation" : "ACCEPT",
+  "reviewDate" : [ 2025, 12, 27 ]
+} ]

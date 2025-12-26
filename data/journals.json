@@ -1,0 +1,11 @@
+[ {
+  "journalId" : 1,
+  "name" : "Журнал вычислительных исследований",
+  "impactFactor" : 2.8,
+  "publicationFrequency" : "QUARTERLY"
+}, {
+  "journalId" : 2,
+  "name" : "Технологии будущего",
+  "impactFactor" : 1.5,
+  "publicationFrequency" : "MONTHLY"
+} ]
